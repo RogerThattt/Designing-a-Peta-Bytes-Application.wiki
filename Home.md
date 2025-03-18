@@ -101,3 +101,36 @@ Historical Learning | Parquet keeps years of data for periodic model retraining
 </body>
 </html>
 
+<html>
+<body>
+<!--StartFragment--><h2 data-start="74" data-end="112">✅ <strong data-start="79" data-end="112">When Does Parquet Make Sense?</strong></h2>
+<p data-start="113" data-end="139"><strong data-start="113" data-end="139">Parquet is ideal when:</strong></p>
+<div class="overflow-x-auto contain-inline-size">
+Criteria | Details | Example
+-- | -- | --
+Data Volume | Tens of GB to Petabytes | > 50 GB or millions of rows growing daily
+Read-Heavy Workloads | Frequent analytics, ML pipelines, queries on subsets of columns | Feature engineering, model scoring
+Columnar Access Patterns | You rarely need to read every column | Predicting fallout only needs 10 out of 100 columns
+Compressibility | Repeated patterns in data (strings, numerics) | Repeated "product_id", "region" fields
+Batch / Streaming Ingestion | Continuous appending of data, partitioning by time | Orders partitioned by day/month
+
+</div>
+<hr data-start="1783" data-end="1786">
+<h2 data-start="1788" data-end="1824">🛠 <strong data-start="1794" data-end="1824">Databricks ML/ETL Specific</strong></h2>
+<ul data-start="1825" data-end="2035">
+<li data-start="1825" data-end="1889"><strong data-start="1827" data-end="1845">Model training</strong> over millions of orders = ideal for Parquet</li>
+<li data-start="1890" data-end="1962"><strong data-start="1892" data-end="1924">Incremental model retraining</strong> using partitions (e.g., last 30 days)</li>
+<li data-start="1963" data-end="2035"><strong data-start="1965" data-end="1989">Streaming to Parquet</strong> as a sink = supports both real-time and batch</li>
+</ul>
+<hr data-start="2037" data-end="2040">
+<h2 data-start="2042" data-end="2063">🎯 <strong data-start="2048" data-end="2063">Bottom Line</strong></h2>
+<blockquote data-start="2064" data-end="2211">
+<p data-start="2066" data-end="2211"><strong data-start="2066" data-end="2113">Parquet makes absolute sense when handling:</strong>
+✅ 50GB+ of data<br data-start="2129" data-end="2132">
+✅ 1M+ records<br data-start="2145" data-end="2148">
+✅ Column-heavy datasets<br data-start="2171" data-end="2174">
+✅ Predictive ML/Analytics workloads</p>
+</blockquote>
+<p data-start="2213" data-end="2390">At <strong data-start="2216" data-end="2234">petabyte scale</strong>, <strong data-start="2236" data-end="2261">Delta Lake on Parquet</strong> is industry-standard for Telco, Finance, IoT — Parquet’s compression and I/O efficiency is what keeps Databricks fast and cheap.</p><!--EndFragment-->
+</body>
+</html>
